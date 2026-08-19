@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickShop - E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>QuickShop</h1>
+
+        <div class="header-right">
+            <span id="welcome"></span>
+            <button onclick="showLogin()">Login</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </header>
+
+    <!-- LOGIN -->
+    <div id="loginSection" class="login-box">
+        <h2>Login</h2>
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p id="loginMessage"></p>
+
+        <div class="demo-info">
+            <p><b>User:</b> user@test.com / user123</p>
+            <p><b>Admin:</b> admin@test.com / admin123</p>
+        </div>
+    </div>
+
+    <!-- STORE -->
+    <main id="storeSection" style="display: none;">
+
+        <section class="products-section">
+            <h2>Products</h2>
+
+            <div id="productList" class="product-grid"></div>
+        </section>
+
+        <aside class="cart">
+            <h2>Cart</h2>
+
+            <div id="cartItems"></div>
+
+            <h3>Total: ₹<span id="total">0</span></h3>
+
+            <button onclick="checkout()">Checkout</button>
+        </aside>
+
+    </main>
+
+    <!-- ADMIN PANEL -->
+    <section id="adminSection" class="admin-panel" style="display: none;">
+
+        <h2>Admin Panel - Add Product</h2>
+
+        <input type="text" id="productName" placeholder="Product name">
+
+        <input type="number" id="productPrice" placeholder="Price">
+
+        <input type="text" id="productDescription" placeholder="Description">
+
+        <button onclick="addProduct()">Add Product</button>
+
+    </section>
+
+    <section id="ordersSection" class="orders">
+        <h2>My Orders</h2>
+
+        <button onclick="loadOrders()">View Orders</button>
+
+        <div id="orderList"></div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
